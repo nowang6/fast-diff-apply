@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Training outputs
+outputs/
+wandb/
+
+# Large local assets / logs
+Qwen2.5-Coder-1.5B/
+FastApply-dataset-v1.0/
+nohup.out
